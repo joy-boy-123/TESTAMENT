@@ -1,0 +1,31 @@
+pick,name,team,role,play_prob,bat_est,wkts_est,mean,p10,p90,p_100plus
+XI,Joe Root,ENG,BAT,0.98,66.2,0.7,140,40,267,0.60
+XI,Marco Jansen,SA,AR,0.95,21.5,3.8,114,33,206,0.54
+XI,Kagiso Rabada,SA,BOWL,0.95,11.6,4.7,111,27,209,0.50
+XI,Gus Atkinson,ENG,BOWL,0.95,13.9,4.4,110,28,205,0.50
+XI,Anrich Nortje,SA,BOWL,0.90,6.2,5.0,102,0,205,0.45
+XI,Harry Brook,ENG,BAT,0.95,47.8,0.0,89,16,181,0.35
+XI,Ben Duckett,ENG,BAT,0.95,44.1,0.0,82,15,166,0.31
+XI,Ryan Rickelton,SA,WK,0.95,33.9,0.0,79,23,146,0.28
+XI,Wiaan Mulder,SA,AR,0.85,25.7,1.8,76,0,150,0.31
+XI,Jofra Archer,ENG,BOWL,0.75,11.0,3.8,75,0,166,0.32
+BENCH,Keshav Maharaj,SA,BOWL,0.80,14.3,3.1,74,0,155,0.30
+BENCH,Brydon Carse,ENG,BOWL,0.75,13.5,3.4,71,0,158,0.30
+XI,Aiden Markram,SA,BAT,0.95,33.0,0.2,67,14,132,0.21
+BENCH,Jordan Cox,ENG,WK,0.85,30.6,0.0,65,0,130,0.21
+BENCH,Temba Bavuma,SA,BAT,0.95,33.5,0.0,64,12,129,0.20
+BENCH,Sam Cook,ENG,BOWL,0.65,9.5,3.6,60,0,148,0.24
+,Ollie Robinson,ENG,BOWL,0.55,13.0,3.9,57,0,156,0.25
+,David Bedingham,SA,BAT,0.85,33.1,0.0,55,0,121,0.16
+,Marques Ackerman,SA,BAT,0.75,37.6,0.0,54,0,129,0.18
+,Simon Harmer,SA,BOWL,0.55,15.0,3.2,52,0,141,0.22
+,Tony de Zorzi,SA,BAT,0.85,30.1,0.0,50,0,110,0.13
+,Jamie Smith,ENG,WK,0.55,36.0,0.0,47,0,127,0.17
+,Lungi Ngidi,SA,BOWL,0.60,6.5,3.2,47,0,125,0.17
+,Sonny Baker,ENG,BOWL,0.60,6.9,3.0,45,0,120,0.15
+,Corbin Bosch,SA,AR,0.45,19.0,2.4,40,0,122,0.16
+,Dan Lawrence,ENG,BAT,0.50,29.5,0.3,32,0,96,0.09
+,Liam Patterson-White,ENG,AR,0.35,28.2,1.8,32,0,115,0.13
+,Emilio Gay,ENG,BAT,0.45,30.0,0.0,26,0,85,0.07
+,Zubayr Hamza,SA,BAT,0.40,26.0,0.0,20,0,69,0.04
+,Lhuan-dre Pretorius,SA,WK,0.15,28.0,0.0,10,0,45,0.03
